@@ -19,14 +19,27 @@ jobs:
             -v "$GITHUB_WORKSPACE:/src" \
             webhdx/devkitppc
 
+
       - name: Package app
         run: |
           mkdir -p release/apps/BettyCrocker
-          cp boot.dol release/apps/BettyCrocker/boot.dol
+
+          DOL="$(find . -type f -name 'boot.dol' -print -quit)"
+
+          if [ -z "$DOL" ]; then
+            echo "ERROR: boot.dol was not generated"
+            find . -type f -name '*.dol' -print
+            exit 1
+          fi
+
+          echo "Found Wii executable: $DOL"
+          cp "$DOL" release/apps/BettyCrocker/boot.dol
           cp apps/BettyCrocker/meta.xml release/apps/BettyCrocker/
           cp -r assets data release/apps/BettyCrocker/
+
           cd release
           zip -r ../BettyCrocker-Wii.zip apps
+
 
       - name: Upload build
         uses: actions/upload-artifact@v4
