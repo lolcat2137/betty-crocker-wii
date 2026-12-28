@@ -19,7 +19,13 @@ jobs:
             -v "$GITHUB_WORKSPACE:/src" \
             webhdx/devkitppc
 
-
+      - name: Locate compiled Wii files
+        run: |
+          echo "Workspace contents:"
+          ls -la
+          echo "Searching for Wii executables:"
+          find . -type f \( -name '*.dol' -o -name '*.elf' \) -print
+          
       - name: Package app
         run: |
           mkdir -p release/apps/BettyCrocker
