@@ -8,48 +8,36 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Check out source
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
       - name: Build Wii app
         run: |
           docker run --rm \
             -v "$GITHUB_WORKSPACE:/src" \
-            webhdx/devkitppc
+            webhdx/devkitppc \
+            bash -c 'cd /src && make V=1 && echo "BUILD OUTPUTS:" && find /src -type f \( -name "*.dol" -o -name "*.elf" \) -print'
 
-      - name: Locate compiled Wii files
-        run: |
-          echo "Workspace contents:"
-          ls -la
-          echo "Searching for Wii executables:"
-          find . -type f \( -name '*.dol' -o -name '*.elf' \) -print
-          
       - name: Package app
         run: |
-          mkdir -p release/apps/BettyCrocker
+          echo "Searching for compiled files..."
+          find . -type f \( -name "*.dol" -o -name "*.elf" \) -print
 
-          DOL="$(find . -type f -name 'boot.dol' -print -quit)"
+          DOL=$(find . -type f -name "*.dol" -print -quit)
 
           if [ -z "$DOL" ]; then
-            echo "ERROR: boot.dol was not generated"
-            find . -type f -name '*.dol' -print
+            echo "No DOL found. Build output must be investigated."
             exit 1
           fi
 
-          echo "Found Wii executable: $DOL"
+          mkdir -p release/apps/BettyCrocker
           cp "$DOL" release/apps/BettyCrocker/boot.dol
           cp apps/BettyCrocker/meta.xml release/apps/BettyCrocker/
           cp -r assets data release/apps/BettyCrocker/
-
           cd release
           zip -r ../BettyCrocker-Wii.zip apps
 
-
-      - name: Upload build
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: BettyCrocker-Wii
           path: BettyCrocker-Wii.zip
-
