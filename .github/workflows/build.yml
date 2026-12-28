@@ -16,7 +16,7 @@ jobs:
           docker run --rm \
             -v "$GITHUB_WORKSPACE:/src" \
             webhdx/devkitppc \
-            bash -c 'cd /src && make V=1 && echo "BUILD OUTPUTS:" && find /src -type f \( -name "*.dol" -o -name "*.elf" \) -print'
+            -c 'cd /src && make clean && make V=1 && echo "BUILD OUTPUTS:" && find /src -type f \( -name "*.dol" -o -name "*.elf" \) -print'
 
       - name: Package app
         run: |
