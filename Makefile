@@ -1,13 +1,13 @@
+
+include $(DEVKITPPC)/wii_rules
+
 TARGET := boot
 BUILD := build
 SOURCES := source
-DATA := data assets
-INCLUDES :=
-
 CFILES := $(foreach dir,$(SOURCES),$(notdir $(wildcard $(dir)/*.c)))
 OFILES := $(CFILES:.c=.o)
 
-CFLAGS := -O2 -Wall $(MACHDEP) $(INCLUDE)
+CFLAGS := -O2 -Wall $(MACHDEP) -I$(LIBOGC_INC)
 CXXFLAGS := $(CFLAGS)
 LDFLAGS := $(MACHDEP) -Wl,-Map,$(notdir $@).map
 
@@ -25,5 +25,3 @@ $(TARGET).dol: $(OFILES)
 
 clean:
 	rm -f $(OFILES) $(TARGET).elf $(TARGET).dol $(TARGET).elf.map
-
--include $(DEVKITPPC)/wii_rules
