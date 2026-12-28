@@ -8,6 +8,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Check out source
         uses: actions/checkout@v4
@@ -15,10 +16,8 @@ jobs:
       - name: Build Wii app
         run: |
           docker run --rm \
-            -v "$GITHUB_WORKSPACE:/project" \
-            -w /project \
-            webhdx/devkitppc:latest \
-            make
+            -v "$GITHUB_WORKSPACE:/src" \
+            webhdx/devkitppc
 
       - name: Package app
         run: |
@@ -26,10 +25,12 @@ jobs:
           cp boot.dol release/apps/BettyCrocker/boot.dol
           cp apps/BettyCrocker/meta.xml release/apps/BettyCrocker/
           cp -r assets data release/apps/BettyCrocker/
-          cd release && zip -r ../BettyCrocker-Wii.zip apps
+          cd release
+          zip -r ../BettyCrocker-Wii.zip apps
 
       - name: Upload build
         uses: actions/upload-artifact@v4
         with:
           name: BettyCrocker-Wii
           path: BettyCrocker-Wii.zip
+
