@@ -1,0 +1,857 @@
+{
+	"IngredientList": [
+    {
+      "Header": "A",
+      "Ingredients": [
+        {
+          "Id": "1",
+          "Name": "Apples",
+          "ItemList": [
+            {
+              "Name": "apples",
+              "Description": "1 cup = 1 medium"
+            },
+            {
+              "Name": "apples",
+              "Description": "1 lb = 3 medium"
+            }
+          ]
+        },
+        {
+          "Id": "2",
+          "Name": "Asparagus",
+          "ItemList": [
+            {
+              "Name": "asparagus",
+              "Description": "1 lb = 16-20 stalks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "B",
+      "Ingredients": [
+        {
+          "Id": "3",
+          "Name": "Bacon",
+          "ItemList": [
+            {
+              "Name": "crumbled",
+              "Description": "1/2 cup = 8 slices, crisply cooked"
+            }
+          ]
+        },
+        {
+          "Id": "4",
+          "Name": "Bananas",
+          "ItemList": [
+            {
+              "Name": "sliced",
+              "Description": "1 cup = 1 medium"
+            },
+            {
+              "Name": "mashed",
+              "Description": "1 cup = 2 medium"
+            }
+          ]
+        },
+        {
+          "Id": "5",
+          "Name": "Beans",
+          "ItemList": [
+            {
+              "Name": "cooked",
+              "Description": "5 cups = 1 pound dried"
+            },
+            {
+              "Name": "green or wax",
+              "Description": "3 cups = 1 pound"
+            }
+          ]
+        },
+        {
+          "Id": "36",
+          "Name": "Beef",
+          "ItemList": [
+            {
+              "Name": "cooked",
+              "Description": "1 cup = 6 ounces"
+            }
+          ]
+        },
+        {
+          "Id": "6",
+          "Name": "Bread",
+          "ItemList": [
+            {
+              "Name": "white",
+              "Description": "12 slices = 1 pound"
+            }
+          ]
+        },
+        {
+          "Id": "7",
+          "Name": "Breadcrumbs",
+          "ItemList": [
+            {
+              "Name": "soft",
+              "Description": "1 cup = 1 1/2 slices (white)"
+            },
+            {
+              "Name": "dry",
+              "Description": "1 cup = 5 slices (white), oven-dried"
+            }
+          ]
+        },
+        {
+          "Id": "8",
+          "Name": "Broccoli",
+          "ItemList": [
+            {
+              "Name": "broccoli",
+              "Description": "1 bunch = 1 1/2 pounds"
+            },
+            {
+              "Name": "florets",
+              "Description": "2 cups = 6 ounces"
+            }
+          ]
+        },
+        {
+          "Id": "9",
+          "Name": "Butter or margarine",
+          "ItemList": [
+            {
+              "Name": "butter or margarine",
+              "Description": "2 cups = 1 pound"
+            },
+            {
+              "Name": "butter or margarine",
+              "Description": "1/2 cup = 1 stick"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "C",
+      "Ingredients": [
+        {
+          "Id": "10",
+          "Name": "Cabbage",
+          "ItemList": [
+            {
+              "Name": "head",
+              "Description": "1 medium = 1 1/2 pounds"
+            }
+          ]
+        },
+        {
+          "Id": "12",
+          "Name": "Carrots",
+          "ItemList": [
+            {
+              "Name": "carrot",
+              "Description": "1 medium = 7 inch"
+            },
+            {
+              "Name": "shredded",
+              "Description": "1 cup = 1 1/2 medium"
+            },
+            {
+              "Name": "sliced",
+              "Description": "1 cup = 2 medium"
+            }
+          ]
+        },
+        {
+          "Id": "13",
+          "Name": "Cauliflower",
+          "ItemList": [
+            {
+              "Name": "head",
+              "Description": "1 medium = 2 pounds"
+            },
+            {
+              "Name": "florets",
+              "Description": "3 cups = 1 pound"
+            }
+          ]
+        },
+        {
+          "Id": "14",
+          "Name": "Celery",
+          "ItemList": [
+            {
+              "Name": "bunch",
+              "Description": "1 medium  = 2 pounds"
+            },
+            {
+              "Name": "chopped",
+              "Description": "1 cup = 2 medium (stalks)"
+            }
+          ]
+        },
+        {
+          "Id": "15",
+          "Name": "Cheese",
+          "ItemList": [
+            {
+              "Name": "shredded or crumbled",
+              "Description": "1 cup = 4 ounces (shredded or crumbled)"
+            },
+            {
+              "Name": "cottage",
+              "Description": "2 cups = 16 ounces (cottage)"
+            },{
+              "Name": "cream",
+              "Description": "1 cup = 8 ounces (cream)"
+            }
+          ]
+        },
+        {
+          "Id": "35",
+          "Name": "Chicken",
+          "ItemList": [
+            {
+              "Name": "cooked",
+              "Description": "1 cup = 6 ounces"
+            }
+          ]
+        },
+        {
+          "Id": "16",
+          "Name": "Chocolate",
+          "ItemList": [
+            {
+              "Name": "chips",
+              "Description": "1 cup = 6 ounces (chips)"
+            },
+            {
+              "Name": "semisweet baking",
+              "Description": "1 square = 1 ounce (semisweet baking)"
+            }
+          ]
+        },
+        {
+          "Id": "17",
+          "Name": "Corn",
+          "ItemList": [
+            {
+              "Name": "sweet, ear",
+              "Description": "1 medium  = 8 ounces (sweet)"
+            },
+            {
+              "Name": "sweet, kernels",
+              "Description": "1 cup = 2 medium (sweet, ears)"
+            }
+          ]
+        },
+        {
+          "Id": "18",
+          "Name": "Cream",
+          "ItemList": [
+            {
+              "Name": "sour",
+              "Description": "1 cup = 8 ounces (sour)"
+            },
+            {
+              "Name": "whipping",
+              "Description": "1 cup = 1/2 pint (whipping)"
+            }
+          ]
+        },
+        {
+          "Id": "19",
+          "Name": "Crumbs",
+          "ItemList": [
+            {
+              "Name": "cookie or wafer",
+              "Description": "1 1/2 cups = 27 pieces"
+            },
+            {
+              "Name": "graham cracker",
+              "Description": "1 1/2 cups = 21 squares"
+            },
+            {
+              "Name": "saltine crackers",
+              "Description": "1 1/2 cups = 29 squares"
+            },
+            {
+              "Name": "vanilla wafer",
+              "Description": "1 1/2 cups = 38 pieces"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "D",
+      "Ingredients": [
+        {
+          "Id": "20",
+          "Name": "Dates",
+          "ItemList": [
+            {
+              "Name": "unpitted",
+              "Description": "1 pound = 2 1/2 cups (pitted and chopped)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "E",
+      "Ingredients": [
+        {
+          "Id": "21",
+          "Name": "Eggs",
+          "ItemList": [
+            {
+              "Name": "eggs",
+              "Description": "1 cup = 4 large"
+            },
+            {
+              "Name": "egg",
+              "Description": "1 large = 1/4 cup fat-free cholesterol-free egg product"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "F",
+      "Ingredients": [
+        {
+          "Id": "22",
+          "Name": "Flour",
+          "ItemList": [
+            {
+              "Name": "flour",
+              "Description": "3 1/2 cups = 1 pound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "G",
+      "Ingredients": [
+        {
+          "Id": "23",
+          "Name": "Garlic",
+          "ItemList": [
+            {
+              "Name": "finely chopped",
+              "Description": "1/2 teaspoon = 1 medium (clove)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "H",
+      "Ingredients": [
+        {
+          "Id": "24",
+          "Name": "Ham",
+          "ItemList": [
+            {
+              "Name": "boneless",
+              "Description": "1/2 pound = 1 1/4 cups (chopped)"
+            }
+          ]
+        },
+        {
+          "Id": "25",
+          "Name": "Honey",
+          "ItemList": [
+            {
+              "Name": "honey",
+              "Description": "1 pound = 1 1/3 cups"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "I",
+      "Ingredients": [
+        {
+          "Id": "26",
+          "Name": "Ice cream/sherbet",
+          "ItemList": [
+            {
+              "Name": "ice cream/sherbet",
+              "Description": "1 quart = 4 cups"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "J",
+      "Ingredients": [
+        {
+          "Id": "27",
+          "Name": "Jalapeno chili",
+          "ItemList": [
+            {
+              "Name": "jalapeno chili",
+              "Description": "1 tablespoon = 1 medium (seeded and chopped)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "K",
+      "Ingredients": [
+        {
+          "Id": "28",
+          "Name": "Kale",
+          "ItemList": [
+            {
+              "Name": "leaves and stems",
+              "Description": "12 ounces = 6 cups (leaves and stems) packed"
+            }
+          ]
+        },
+        {
+          "Id": "29",
+          "Name": "Kiwi",
+          "ItemList": [
+            {
+              "Name": "kiwi",
+              "Description": "2 medium  = 3/4 cup (chopped or sliced)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "L",
+      "Ingredients": [
+        {
+          "Id": "30",
+          "Name": "Lemon or lime",
+          "ItemList": [
+            {
+              "Name": "grated",
+              "Description": "1 1/2 teaspoon = 1 medium"
+            },
+            {
+              "Name": "juice",
+              "Description": "2 tablespoons = 1 medium"
+            }
+          ]
+        },
+        {
+          "Id": "32",
+          "Name": "Lettuce",
+          "ItemList": [
+            {
+              "Name": "shredded",
+              "Description": "2 cups = 5 ounces"
+            },
+            {
+              "Name": "pieces",
+              "Description": "6 cups = 1 pound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "M",
+      "Ingredients": [
+        {
+          "Id": "33",
+          "Name": "Marshmallow",
+          "ItemList": [
+            {
+              "Name": "marshmallow",
+              "Description": "1 large = 10 miniature"
+            }
+          ]
+        },
+        {
+          "Id": "34",
+          "Name": "Melon",
+          "ItemList": [
+            {
+              "Name": "melon",
+              "Description": "15 ounces = 3 cups (chopped)"
+            }
+          ]
+        },
+        {
+          "Id": "38",
+          "Name": "Mushrooms",
+          "ItemList": [
+            {
+              "Name": "fresh, sliced",
+              "Description": "6 cups = 1 pound (fresh)"
+            },
+            {
+              "Name": "fresh, chopped",
+              "Description": "2 1/2 cups = 8 ounces (fresh)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "N",
+      "Ingredients": [
+        {
+          "Id": "39",
+          "Name": "Nuts",
+          "ItemList": [
+            {
+              "Name": "chopped, sliced or slivered",
+              "Description": "1 cup = 4 ounces"
+            },
+            {
+              "Name": "whole or halves",
+              "Description": "3 cups = 1 pound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "O",
+      "Ingredients": [
+        {
+          "Id": "40",
+          "Name": "Olives",
+          "ItemList": [
+            {
+              "Name": "pimento stuffed",
+              "Description": "1 cup = 24 large (pimento stuffed)"
+            },
+            {
+              "Name": "pimento stuffed",
+              "Description": "1 cup = 36 small (pimento stuffed)"
+            },
+            {
+              "Name": "pitted, sliced",
+              "Description": "1 cup = 32 medium (pitted, sliced)"
+            }
+          ]
+        },
+        {
+          "Id": "41",
+          "Name": "Onions",
+          "ItemList": [
+            {
+              "Name": "green, with top",
+              "Description": "1 medium = 1/2 ounce (green, with top)"
+            },
+            {
+              "Name": "green, chopped",
+              "Description": "2 tablespoons = 2 medium (green, with top)"
+            },
+            {
+              "Name": "green, sliced",
+              "Description": "1/4 cup = 4 medium (green, with top)"
+            },
+            {
+              "Name": "yellow or white",
+              "Description": "1 medium  = 3 ounces (yellow or white)"
+            },
+            {
+              "Name": "chopped, yellow or white",
+              "Description": "1/2 cup = 1 medium (yellow or white)"
+            }
+          ]
+        },
+        {
+          "Id": "42",
+          "Name": "Oranges",
+          "ItemList": [
+            {
+              "Name": "peel",
+              "Description": "2 tablespoons  = 1 medium"
+            },
+            {
+              "Name": "juice",
+              "Description": "1/2 cup = 1 medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "P",
+      "Ingredients": [
+        {
+          "Id": "43",
+          "Name": "Pasta",
+          "ItemList": [
+            {
+              "Name": "macaroni, cooked",
+              "Description": "4 cups = 2 cups (macaroni, uncooked)"
+            },
+            {
+              "Name": "egg noodles, cooked",
+              "Description": "4 cups = 5 cups (egg noodles, uncooked)"
+            },
+            {
+              "Name": "spaghetti, cooked",
+              "Description": "4 cups = 8 ounces (spaghetti, uncooked)"
+            }
+          ]
+        },
+        {
+          "Id": "44",
+          "Name": "Peppers",
+          "ItemList": [
+            {
+              "Name": "bell, chopped",
+              "Description": "1/2 cup = 1 small (bell)"
+            },
+            {
+              "Name": "bell, chopped",
+              "Description": "1 cup = 1 medium (bell)"
+            },
+            {
+              "Name": "bell, chopped",
+              "Description": "1 1/2 cups = 1 large (bell)"
+            }
+          ]
+        },
+        {
+          "Id": "37",
+          "Name": "Pork",
+          "ItemList": [
+            {
+              "Name": "cooked",
+              "Description": "1 cup = 6 ounces"
+            }
+          ]
+        },
+        {
+          "Id": "45",
+          "Name": "Potatoes",
+          "ItemList": [
+            {
+              "Name": "new",
+              "Description": "10 small = 6 ounces (new)"
+            },
+            {
+              "Name": "red, white, sweet, yam",
+              "Description": "1 medium = 6 ounces (red, white, sweet, yam)"
+            },
+            {
+              "Name": "red or white, sliced",
+              "Description": "1 cup = 1 medium (red or white)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "Q",
+      "Ingredients": [
+        {
+          "Id": "46",
+          "Name": "Quinoa",
+          "ItemList": [
+            {
+              "Name": "uncooked",
+              "Description": "1 cup = 4 cups (cooked)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "R",
+      "Ingredients": [
+        {
+          "Id": "47",
+          "Name": "Rice",
+          "ItemList": [
+            {
+              "Name": "brown, cooked",
+              "Description": "4 cups = 1 cup (brown, uncooked)"
+            },
+            {
+              "Name": "white, cooked",
+              "Description": "2 cups = 1 cup (white, uncooked)"
+            },
+            {
+              "Name": "long grain, cooked",
+              "Description": "3 cups = 1 cup (long grain, uncooked)"
+            },
+            {
+              "Name": "wild, cooked",
+              "Description": "3 cups = 1 cup (wild, uncooked)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "S",
+      "Ingredients": [
+        {
+          "Id": "48",
+          "Name": "Shrimp",
+          "ItemList": [
+            {
+              "Name": "jumbo, uncooked",
+              "Description": "1 pound = 25 pieces"
+            },
+            {
+              "Name": "large, uncooked",
+              "Description": "1 pound = 25 pieces"
+            },
+            {
+              "Name": "medium, uncooked",
+              "Description": "1 pound = 45 pieces"
+            },
+            {
+              "Name": "small, uncooked",
+              "Description": "1 pound = 60 pieces"
+            }
+          ]
+        },
+        {
+          "Id": "11",
+          "Name": "Slaw",
+          "ItemList": [
+            {
+              "Name": "shredded",
+              "Description": "4 cups = 1 pound"
+            }
+          ]
+        },
+        {
+          "Id": "49",
+          "Name": "Spinach",
+          "ItemList": [
+            {
+              "Name": "leaves and stems",
+              "Description": "6 ounces = 4 cups (leaves and stems) lightly packed"
+            },
+            {
+              "Name": "chopped",
+              "Description": "1/2 cup = 1 small"
+            }
+          ]
+        },
+        {
+          "Id": "50",
+          "Name": "Sugar",
+          "ItemList": [
+            {
+              "Name": "brown, packed",
+              "Description": "2 1/4 cups = 1 pound (brown, packed)"
+            },
+            {
+              "Name": "granulated, packed",
+              "Description": "2 1/4 cups = 1 pound (granulated, packed)"
+            },
+            {
+              "Name": "powdered",
+              "Description": "4 cups = 1 pound (powdered)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "T",
+      "Ingredients": [
+        {
+          "Id": "51",
+          "Name": "Tomato",
+          "ItemList": [
+            {
+              "Name": "chopped",
+              "Description": "1 cup = 1 large"
+            },
+            {
+              "Name": "chopped",
+              "Description": "1/2 cup = 1 small"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "U",
+      "Ingredients": [
+        {
+          "Id": "52",
+          "Name": "Unsweetened baking chocolate",
+          "ItemList": [
+            {
+              "Name": "unsweetened baking chocolate",
+              "Description": "8 ounce package = 2 3/4 cup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "W",
+      "Ingredients": [
+        {
+          "Id": "53",
+          "Name": "Watermelon",
+          "ItemList": [
+            {
+              "Name": "watermelon",
+              "Description": "10 pounds = 20 cups cubed"
+            }
+          ]
+        },
+        {
+          "Id": "54",
+          "Name": "Wheatgerm",
+          "ItemList": [
+            {
+              "Name": "wheatgerm",
+              "Description": "12 ounces = 3 cups"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "Y",
+      "Ingredients": [
+        {
+          "Id": "55",
+          "Name": "Yeast",
+          "ItemList": [
+            {
+              "Name": "yeast",
+              "Description": "1/4 ounce package = 1 scant tablespoon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Header": "Z",
+      "Ingredients": [
+        {
+          "Id": "56",
+          "Name": "Zucchini",
+          "ItemList": [
+            {
+              "Name": "zucchini",
+              "Description": "8 oz = 2 cups (chopped)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{"Measurements": [
+  {
+    "GroupName": "",
+    "Pairs": [
+      ["1 dash", "<1/8 tsp"],
+      ["1 pinch", "<1/8 tsp"]
+    ]
+  },
+  {
+    "GroupName": "Teaspoon (tsp)",
+    "Pairs": [
+      ["1 tsp", "1/3 tbsp"],
+      ["3 tsp", "1 tbsp"]
+    ]
+  },
+  {
+    "GroupName": "Tablespoon (tbsp)",
+    "Pairs": [
+      ["1/2 tbsp", "1 1/2 tsp"],
+      ["2 tbsp", "1/8 cup"],
+      ["3 tbsp", "1 1/2 ounce"],
+      ["4 tbsp", "1/4 cup"],
+      ["5 1/3 tbsp", "1/3 cup", "5 tbsp + 1 tsp"],
+      ["8 tbsp", "1/2 cup"],
+      ["10 2/3 tbsp", "2/3 cup", "10 tbsp + 2 tsp"],
+      ["12 tbsp", "3/4 cup"],
+      ["16 tbsp", "1 cup", "1/2 pint"]
+    ]
+  },
+  {
+    "GroupName": "Cup",
+    "Pairs": [
+      ["1/8 cup", "2 tbsp"],
+      ["1/4 cup", "4 tbsp"],
+      ["1/3 cup", "5 tbsp + 1 tsp"],
+      ["3/8 cup", "1/4 cup  + 2 tbsp"],
+      ["1/2 cup", "8 tbsp"],
+      ["2/3 cup", "10 tbsp + 2 tsp"],
+      ["5/8 cup", "1/2 cup  + 2 tbsp"],
+      ["3/4 cup", "12 tbsp"],
+      ["7/8 cup", "3/4 cup  + 2 tbsp"],
+      ["1 cup", "16 tbsp", "1/2 pint"],
+      ["2 cups", "1 pint"],
+      ["3 cups", "1 1/2 pints"],
+      ["4 cups", "1 quart"],
+      ["8 cups", "2 quarts"]
+    ]
+  },
+  {
+    "GroupName": "Pint",
+    "Pairs": [
+      ["1 pint", "2 cups"],
+      ["2 pints", "1 quart"]
+    ]
+  },
+  {
+    "GroupName": "Quart",
+    "Pairs": [
+      ["1 quart", "2 pints", "4 cups"],
+      ["4 quarts", "1 gallon"]
+    ]
+  },
+  {
+    "GroupName": "Gallon",
+    "Pairs": [
+      ["1 gallon", "4 quarts", "8 pints", "16 cups"]
+    ]
+  },
+  {
+    "GroupName": "Ounces (oz)",
+    "Pairs": [
+      ["16 oz", "1 pound"],
+      ["1/2 fluid oz", "1 tbsp"],
+      ["1 fluid oz", "2 tbsp", "1/8 cup"],
+      ["1 1/2 fluid oz", "3 tbsp", "1 jigger"],
+      ["2 fluid oz", "4 tbsp", "1/4 cup"],
+      ["4 fluid oz", "8 tbsp", "1/2 cup"],
+      ["6 fluid oz", "12 tbsp", "3/4 cup"],
+      ["8 fluid oz", "16 tbsp", "1 cup", "1/2 pint"],
+      ["16 fluid oz", "2 cups", "1 pint"],
+      ["24 fluid oz", "3 cups", "1 1/2 pints"],
+      ["32 fluid oz", "4 cups", "1 quart"],
+      ["64 fluid oz", "8 cups", "2 quarts"],
+      ["128 fluid oz", "16 cups", "4 quarts", "8 pints", "1 gallon"]
+    ]
+  }
+]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>Betty Crocker Cookbook</name>
+  <coder>Betty Crocker Wii Project</coder>
+  <version>0.1.0</version>
+  <release_date>20261227000000</release_date>
+  <short_description>Betty Crocker cookbook for Wii</short_description>
+  <long_description>Early native Wii port. Browse the menu with the Wii Remote.</long_description>
+</app>

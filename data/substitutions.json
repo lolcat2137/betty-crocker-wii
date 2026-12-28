@@ -1,0 +1,969 @@
+{
+  "IngredientList": [
+    {
+      "Header": "A",
+      "Ingredients": [
+          {
+              "Id": "1",
+              "Name": "All-purpose flour",
+              "ItemList": [
+                  {
+                      "Name": "1 cup",
+                      "Description": "1 cup plus 2 tablespoons cake flour"
+                  }
+              ]
+          },
+          {
+              "Id": "2",
+              "Name": "Allspice",
+              "ItemList": [
+                  {
+                      "Name": "1 teaspoon",
+                      "Description": "1/2 teaspoon cinnamon + 1/4 teaspoon ginger and 1/4 teaspoon cloves"
+                  }
+              ]
+          },
+          {
+              "Id": "3",
+              "Name": "Apple pie spice",
+              "ItemList": [
+                  {
+                      "Name": "1 teaspoon",
+                      "Description": "1/2 teaspoon ground cinnamon + 1/4 teaspoon ground ginger, 1/8 teaspoon ground allspice and 1/8 teaspoon ground nutmeg"
+                  }
+              ]
+          },
+          {
+              "Id": "4",
+              "Name": "Arrowroot starch",
+              "ItemList": [
+                  {
+                      "Name": "1 teaspoon",
+                      "Description": "1 tablespoon flour OR 1 1/2 teaspoons cornstarch"
+                  }
+              ]
+          }
+      ]
+    },
+    {
+        "Header": "B",
+        "Ingredients": [
+            {
+                "Id": "5",
+                "Name": "Baking mix",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup pancake mix OR 1 cup easy biscuit mixture"
+                    }
+                ]
+            },
+            {
+                "Id": "6",
+                "Name": "Baking powder",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon ",
+                        "Description": "1/4 teaspoon baking soda + 1/2 teaspoon cream of tarter"
+                    }
+                ]
+            },
+            {
+                "Id": "7",
+                "Name": "Balsamic vinegar",
+                "ItemList": [
+                    {
+                        "Name": "1 tablespoon ",
+                        "Description": "1 tablespoon sherry or cider vinegar"
+                    }
+                ]
+            },
+            {
+                "Id": "8",
+                "Name": "Beef broth",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 teaspoon or cube beef bouillon dissolved in 1 cup boiling water"
+                    }
+                ]
+            },
+            {
+                "Id": "9",
+                "Name": "Beer",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup nonalcoholic beer, apple cider or beef broth"
+                    }
+                ]
+            },
+            {
+                "Id": "10",
+                "Name": "Brandy",
+                "ItemList": [
+                    {
+                        "Name": "1/4 cup",
+                        "Description": "1 teaspoon imitation brandy extract + enough water to make 1/4 cup"
+                    }
+                ]
+            },
+            {
+                "Id": "11",
+                "Name": "Breadcrumbs",
+                "ItemList": [
+                    {
+                        "Name": "1/4 cup",
+                        "Description": "1/4 cup finely crushed cracker crumbs, corn flakes, or old fashioned oats (quick cooking or old-fashioned)"
+                    }
+                ]
+            },
+            {
+                "Id": "12",
+                "Name": "Brown sugar",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup granulated sugar + 2 tablespoons molasses or dark corn syrup"
+                    }
+                ]
+            },
+            {
+                "Id": "13",
+                "Name": "Buttermilk",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 tablespoon lemon juice or white vinegar + 1 cup milk or plain yogurt"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "C",
+        "Ingredients": [
+            {
+                "Id": "14",
+                "Name": "Cake flour",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup all-purpose flour minus 2 tablespoons"
+                    }
+                ]
+            },
+            {
+                "Id": "15",
+                "Name": "Canned tomatoes",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 1/3 cups fresh tomatoes simmered 10 minutes"
+                    }
+                ]
+            },
+            {
+                "Id": "16",
+                "Name": "Cheese (cottage)",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup cheese (farmers or ricotta)"
+                    }
+                ]
+            },
+            {
+                "Id": "17",
+                "Name": "Cheese (cream)",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup mascarpone cheese"
+                    }
+                ]
+            },
+            {
+                "Id": "18",
+                "Name": "Cheese (farmers)",
+                "ItemList": [
+                    {
+                        "Name": "8 ounces",
+                        "Description": "8 ounces cheese (cottage)"
+                    }
+                ]
+            },
+            {
+                "Id": "19",
+                "Name": "Cheese (parmesan)",
+                "ItemList": [
+                    {
+                        "Name": "1/2 cup",
+                        "Description": "1/2 cup cheese (asiago or romano)"
+                    }
+                ]
+            },
+            {
+                "Id": "20",
+                "Name": "Chervil (fresh, chopped)",
+                "ItemList": [
+                    {
+                        "Name": "1 tablespoon",
+                        "Description": "1 tablespoon parsley (fresh, chopped)"
+                    }
+                ]
+            },
+            {
+                "Id": "21",
+                "Name": "Chicken broth",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 teaspoon or cube chicken bouillon dissolved in 1 cup boiling water"
+                    }
+                ]
+            },
+            {
+                "Id": "22",
+                "Name": "Cocoa",
+                "ItemList": [
+                    {
+                        "Name": "1/4 cup",
+                        "Description": "1 square (1 oz) unsweetened chocolate"
+                    }
+                ]
+            },
+            {
+                "Id": "23",
+                "Name": "Cornstarch",
+                "ItemList": [
+                    {
+                        "Name": "1 tablespoon",
+                        "Description": "2 tablespoons all-purpose flour"
+                    }
+                ]
+            },
+            {
+                "Id": "24",
+                "Name": "Cream of mushroom soup",
+                "ItemList": [
+                    {
+                        "Name": "1 can",
+                        "Description": "1 can cream of celery, chicken or golden mushroom soup"
+                    }
+                ]
+            },
+            {
+                "Id": "25",
+                "Name": "Crème fraiche",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1/2 cup heavy cream + 1/2 cup sour cream"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "D",
+        "Ingredients": [
+            {
+                "Id": "26",
+                "Name": "Dark corn syrup",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup light corn syrup or 3/4 cup light corn syrup plus 1/4 cup molasses or 1 cup maple-flavored syrup"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "E",
+        "Ingredients": [
+            {
+                "Id": "27",
+                "Name": "Egg",
+                "ItemList": [
+                    {
+                        "Name": "1 large",
+                        "Description": "2 egg whites or 1/4 cup fat-free cholesterol-free egg product"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "F",
+        "Ingredients": [
+            {
+                "Id": "28",
+                "Name": "Fresh herbs",
+                "ItemList": [
+                    {
+                        "Name": "1 tablespoon",
+                        "Description": "3/4 teaspoon dried herbs"
+                    }
+                ]
+            },
+            {
+                "Id": "29",
+                "Name": "Fresh lemon juice",
+                "ItemList": [
+                    {
+                        "Name": "1 tablespoon",
+                        "Description": "1 tablespoon bottled lemon juice or white vinegar"
+                    }
+                ]
+            },
+            {
+                "Id": "30",
+                "Name": "Fresh mushrooms, cooked & sliced",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 can (4 oz) mushroom pieces and stems, drained"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "G",
+        "Ingredients": [
+            {
+                "Id": "31",
+                "Name": "Garlic",
+                "ItemList": [
+                    {
+                        "Name": "1 clove",
+                        "Description": "1/8 teaspoon garlic powder or 1/4 teaspoon instant minced garlic"
+                    }
+                ]
+            },
+            {
+                "Id": "32",
+                "Name": "Gingerroot",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "3/4 teaspoon ground ginger"
+                    }
+                ]
+            },
+            {
+                "Id": "33",
+                "Name": "Grated lemon peel",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "1 teaspoon dried lemon peel"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "H",
+        "Ingredients": [
+            {
+                "Id": "34",
+                "Name": "Hazelnuts",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup macadamia nuts or almonds"
+                    }
+                ]
+            },
+            {
+                "Id": "35",
+                "Name": "Honey",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup brown rice syrup"
+                    }
+                ]
+            },
+            {
+                "Id": "36",
+                "Name": "Hot pepper sauce",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "3/4 teaspoon cayenne pepper + 1 teaspoon vinegar"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "I",
+        "Ingredients": [
+            {
+                "Id": "37",
+                "Name": "Ice cream",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup frozen yogurt"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "J",
+        "Ingredients": [
+            {
+                "Id": "38",
+                "Name": "Jam",
+                "ItemList": [
+                    {
+                        "Name": "1 tablespoon",
+                        "Description": "1 tablespoon jelly"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "K",
+        "Ingredients": [
+            {
+                "Id": "39",
+                "Name": "Ketchup",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup tomato sauce + 1 teaspoon vinegar and 2 tablespoons sugar"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "L",
+        "Ingredients": [
+            {
+                "Id": "40",
+                "Name": "Lard",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup shortening OR 1 cup butter"
+                    }
+                ]
+            },
+            {
+                "Id": "41",
+                "Name": "Lemon juice",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "1/2 teaspoon vinegar OR 1 teaspoon white wine or 1 teaspoon lime juice"
+                    }
+                ]
+            },
+            {
+                "Id": "42",
+                "Name": "Lemon zest",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "1/2 teaspoon lemon extract OR 2 tablespoons lemon juice"
+                    }
+                ]
+            },
+            {
+                "Id": "43",
+                "Name": "Light corn syrup",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup granulated sugar + 1/4 cup water"
+                    }
+                ]
+            },
+            {
+                "Id": "44",
+                "Name": "Lime juice",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "1/2 teaspoon vinegar OR 1 teaspoon white wine or 1 teaspoon lemon juice"
+                    }
+                ]
+            },
+            {
+                "Id": "45",
+                "Name": "Lime zest",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "1/2 teaspoon lemon zest"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "M",
+        "Ingredients": [
+            {
+                "Id": "46",
+                "Name": "Mace",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "1 teaspoon nutmeg"
+                    }
+                ]
+            },
+            {
+                "Id": "47",
+                "Name": "Margarine",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup butter OR 1 cup shortening plus 1/2 teaspoon salt"
+                    }
+                ]
+            },
+            {
+                "Id": "48",
+                "Name": "Mayonnaise",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup sour cream OR 1 cup plain yogurt"
+                    }
+                ]
+            },
+            {
+                "Id": "49",
+                "Name": "Milk",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1/2 cup evaporated milk + 1/2 cup water"
+                    }
+                ]
+            },
+            {
+                "Id": "50",
+                "Name": "Milk (whole)",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup unflavored, unsweetened soy milk OR 1 cup unflavored, unsweetened rice milk"
+                    }
+                ]
+            },
+            {
+                "Id": "51",
+                "Name": "Mint (fresh)",
+                "ItemList": [
+                    {
+                        "Name": "1/4 cup",
+                        "Description": "1 tablespoon mint (leaves, dried)"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "N",
+        "Ingredients": [
+            {
+                "Id": "52",
+                "Name": "Navy beans",
+                "ItemList": [
+                    {
+                        "Name": "8 oz",
+                        "Description": "8 oz great northern beans"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "O",
+        "Ingredients": [
+            {
+                "Id": "53",
+                "Name": "Orange juice",
+                "ItemList": [
+                    {
+                        "Name": "1 tablespoon",
+                        "Description": "1 tablespoon other citrus juice"
+                    }
+                ]
+            },
+            {
+                "Id": "54",
+                "Name": "Orange zest",
+                "ItemList": [
+                    {
+                        "Name": "1 tablespoon",
+                        "Description": "1/2 teaspoon orange extract OR 1 teaspoon lemon juice"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "P",
+        "Ingredients": [
+            {
+                "Id": "55",
+                "Name": "Pepperoni",
+                "ItemList": [
+                    {
+                        "Name": "1 ounce",
+                        "Description": "1 ounce salami"
+                    }
+                ]
+            },
+            {
+                "Id": "56",
+                "Name": "Poultry seasoning",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "1/4 teaspoon ground thyme + 3/4 teaspoon ground sage"
+                    }
+                ]
+            },
+            {
+                "Id": "57",
+                "Name": "Pumpkin pie spice",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "1/2 teaspoon ground cinnamon + 1/4 teaspoon ground ginger, 1/8 teaspoon ground allspice and 1/8 teaspoon ground nutmeg"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "Q",
+        "Ingredients": [
+            {
+                "Id": "58",
+                "Name": "Quinoa (cooked)",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup couscous (cooked)"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "R",
+        "Ingredients": [
+            {
+                "Id": "59",
+                "Name": "Raisins",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup dried currants or cranberries"
+                    }
+                ]
+            },
+            {
+                "Id": "60",
+                "Name": "Red wine",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup nonalcoholic wine, apple cider, beef broth, tomato juice or water"
+                    }
+                ]
+            },
+            {
+                "Id": "61",
+                "Name": "Rice (arborio)",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup rice (white or brown, uncooked)"
+                    }
+                ]
+            },
+            {
+                "Id": "62",
+                "Name": "Rum",
+                "ItemList": [
+                    {
+                        "Name": "1 tablespoon",
+                        "Description": "1/2 teaspoon rum extract + enough water to make 1 tablespoon"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "S",
+        "Ingredients": [
+            {
+                "Id": "63",
+                "Name": "Saffron",
+                "ItemList": [
+                    {
+                        "Name": "1/4 teaspoon",
+                        "Description": "1/4 teaspoon turmeric"
+                    }
+                ]
+            },
+            {
+                "Id": "64",
+                "Name": "Self-rising flour",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup all-purpose flour plus 1-1/2 teaspoon baking powder and 1/2 teaspoon salt"
+                    }
+                ]
+            },
+            {
+                "Id": "65",
+                "Name": "Semisweet baking chocolate",
+                "ItemList": [
+                    {
+                        "Name": "1 ounce ",
+                        "Description": "1 ounce unsweetened baking chocolate + 1 tablespoon sugar"
+                    }
+                ]
+            },
+            {
+                "Id": "66",
+                "Name": "Semisweet chocolate chips",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "6 ounces semisweet baking chocolate, chopped"
+                    }
+                ]
+            },
+            {
+                "Id": "67",
+                "Name": "Shortening",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup butter OR 1 cup margarine minus 1/2 teaspoon salt from recipe"
+                    }
+                ]
+            },
+            {
+                "Id": "68",
+                "Name": "Sour cream",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup plain yogurt or greek yogurt"
+                    }
+                ]
+            },
+            {
+                "Id": "69",
+                "Name": "Soy sauce",
+                "ItemList": [
+                    {
+                        "Name": "1/2 cup",
+                        "Description": "4 tablespoons worcestershire sauce + 1 tablespoon water"
+                    }
+                ]
+            },
+            {
+                "Id": "70",
+                "Name": "Stock (beef or chicken)",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cube beef or chicken bouillon + dissolved in 1 cup water"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "T",
+        "Ingredients": [
+            {
+                "Id": "71",
+                "Name": "Tomato juice",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1/2 cup tomato sauce + 1/2 cup water"
+                    }
+                ]
+            },
+            {
+                "Id": "72",
+                "Name": "Tomato paste",
+                "ItemList": [
+                    {
+                        "Name": "1/2 cup",
+                        "Description": "1 cup tomato sauce cooked and reduced to 1/2 cup"
+                    }
+                ]
+            },
+            {
+                "Id": "73",
+                "Name": "Tomato sauce",
+                "ItemList": [
+                    {
+                        "Name": "2 cups",
+                        "Description": "3/4 cup tomato paste + 1 cup water"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "U",
+        "Ingredients": [
+            {
+                "Id": "74",
+                "Name": "Unsweetened baking chocolate",
+                "ItemList": [
+                    {
+                        "Name": "1 ounce",
+                        "Description": "3 tablespoons baking cocoa + 1 tablespoon vegetable oil, or melted shortening or margarine"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "V",
+        "Ingredients": [
+            {
+                "Id": "75",
+                "Name": "Vegetable broth",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 teaspoon or cube vegetable bouillon dissolved in 1 cup boiling water"
+                    }
+                ]
+            },
+            {
+                "Id": "76",
+                "Name": "Vegetable oil (for baking)",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup applesauce OR 1 cup fruit puree"
+                    }
+                ]
+            },
+            {
+                "Id": "77",
+                "Name": "Vegetable oil (for frying)",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup lard OR 1 cup vegetable shortening"
+                    }
+                ]
+            },
+            {
+                "Id": "78",
+                "Name": "Vanilla (extract)",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "1 inch piece vanilla (bean)"
+                    }
+                ]
+            },
+            {
+                "Id": "79",
+                "Name": "Vinegar",
+                "ItemList": [
+                    {
+                        "Name": "1 teaspoon",
+                        "Description": "1 teaspoon lemon juice OR 1 teaspoon lime juice or 2 teaspoons white wine"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "W",
+        "Ingredients": [
+            {
+                "Id": "80",
+                "Name": "White wine",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup nonalcoholic wine, white grape juice, apple juice, chicken broth or water"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "Y",
+        "Ingredients": [
+            {
+                "Id": "81",
+                "Name": "Yeast (regular or quick active dry)",
+                "ItemList": [
+                    {
+                        "Name": "1/4 ounce",
+                        "Description": "2 1/4 teaspoons yeast (regular or quick active dry)"
+                    }
+                ]
+            },
+            {
+                "Id": "82",
+                "Name": "Yellow mustard",
+                "ItemList": [
+                    {
+                        "Name": "1 tablespoon",
+                        "Description": "1 teaspoon ground mustard"
+                    }
+                ]
+            },
+            {
+                "Id": "83",
+                "Name": "Yogurt, plain",
+                "ItemList": [
+                    {
+                        "Name": "1 cup",
+                        "Description": "1 cup sour cream"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Header": "Z",
+        "Ingredients": [
+            {
+                "Id": "84",
+                "Name": "Zucchini",
+                "ItemList": [
+                    {
+                        "Name": "8 ounces",
+                        "Description": "8 ounces summer squash"
+                    }
+                ]
+            }
+        ]
+    }
+  ]
+}
